@@ -1,0 +1,24 @@
+{
+    "name": "ricopie/php-shared-kernel",
+    "description": "Shared Kernel for PHP projects using DDD pragmatic approach.",
+    "license": "GPL-3.0",
+    "authors": [
+        {
+            "name": "Enrico Pradana",
+            "email": "rico.miecho@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "brick/phonenumber": "^0.8",
+        "brick/postcode": "^0.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "SharedKernel\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
